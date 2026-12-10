@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="738" viewBox="0 0 1440 738">
+<rect width="1440" height="738" rx="14" fill="#17191f"/>
+<path d="M14 0h1412a14 14 0 0 1 14 14v32H0V14A14 14 0 0 1 14 0" fill="#282c34"/>
+<circle cx="24" cy="23" r="6.5" fill="#ff6b83"/>
+<circle cx="46" cy="23" r="6.5" fill="#ffd166"/>
+<circle cx="68" cy="23" r="6.5" fill="#71d99e"/>
+<text x="92" y="29" fill="#e8eaf0" font-family="Consolas,monospace" font-size="16" font-weight="600">lib/widgets/recipe_grid_card.dart  |  A3 GRID HERO &amp; HEART</text>
+<text x="24" y="78" fill="#67707d" font-family="Consolas,monospace" font-size="14">26</text>
+<text x="72" y="78" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">        </tspan><tspan fill="#d7dfec">child</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#ffcb6b">Column</tspan><tspan fill="#d7dfec">( </tspan></text>
+<text x="24" y="103" fill="#67707d" font-family="Consolas,monospace" font-size="14">27</text>
+<text x="72" y="103" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">          </tspan><tspan fill="#d7dfec">crossAxisAlignment</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#ffcb6b">CrossAxisAlignment</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">stretch</tspan><tspan fill="#d7dfec">, </tspan></text>
+<text x="24" y="128" fill="#67707d" font-family="Consolas,monospace" font-size="14">28</text>
+<text x="72" y="128" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">          </tspan><tspan fill="#d7dfec">children</tspan><tspan fill="#d7dfec">: [ </tspan></text>
+<text x="24" y="153" fill="#67707d" font-family="Consolas,monospace" font-size="14">29</text>
+<text x="72" y="153" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">            </tspan><tspan fill="#ffcb6b">Expanded</tspan><tspan fill="#d7dfec">( </tspan></text>
+<text x="24" y="178" fill="#67707d" font-family="Consolas,monospace" font-size="14">30</text>
+<text x="72" y="178" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">              </tspan><tspan fill="#d7dfec">child</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#ffcb6b">Stack</tspan><tspan fill="#d7dfec">( </tspan></text>
+<text x="24" y="203" fill="#67707d" font-family="Consolas,monospace" font-size="14">31</text>
+<text x="72" y="203" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                </tspan><tspan fill="#d7dfec">fit</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#ffcb6b">StackFit</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">expand</tspan><tspan fill="#d7dfec">, </tspan></text>
+<text x="24" y="228" fill="#67707d" font-family="Consolas,monospace" font-size="14">32</text>
+<text x="72" y="228" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                </tspan><tspan fill="#d7dfec">children</tspan><tspan fill="#d7dfec">: [ </tspan></text>
+<text x="24" y="253" fill="#67707d" font-family="Consolas,monospace" font-size="14">33</text>
+<text x="72" y="253" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                  </tspan><tspan fill="#ffcb6b">RecipeHero</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">recipeId</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#d7dfec">recipe</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">id</tspan><tspan fill="#d7dfec">, </tspan><tspan fill="#d7dfec">child</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#ffcb6b">RecipeImage</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">url</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#d7dfec">recipe</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">image</tspan><tspan fill="#d7dfec">, </tspan><tspan fill="#d7dfec">cacheWidth</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#f78c6c">500</tspan><tspan fill="#d7dfec">)),</tspan></text>
+<text x="24" y="278" fill="#67707d" font-family="Consolas,monospace" font-size="14">34</text>
+<text x="72" y="278" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                  </tspan><tspan fill="#ffcb6b">Positioned</tspan><tspan fill="#d7dfec">( </tspan></text>
+<text x="24" y="303" fill="#67707d" font-family="Consolas,monospace" font-size="14">35</text>
+<text x="72" y="303" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                    </tspan><tspan fill="#d7dfec">top</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#f78c6c">4</tspan><tspan fill="#d7dfec">, </tspan></text>
+<text x="24" y="328" fill="#67707d" font-family="Consolas,monospace" font-size="14">36</text>
+<text x="72" y="328" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                    </tspan><tspan fill="#d7dfec">right</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#f78c6c">4</tspan><tspan fill="#d7dfec">, </tspan></text>
+<text x="24" y="353" fill="#67707d" font-family="Consolas,monospace" font-size="14">37</text>
+<text x="72" y="353" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                    </tspan><tspan fill="#d7dfec">child</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#ffcb6b">IconButton</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">filledTonal</tspan><tspan fill="#d7dfec">( </tspan></text>
+<text x="24" y="378" fill="#67707d" font-family="Consolas,monospace" font-size="14">38</text>
+<text x="72" y="378" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                      </tspan><tspan fill="#d7dfec">icon</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#ffcb6b">AnimatedSwitcher</tspan><tspan fill="#d7dfec">(</tspan></text>
+<text x="24" y="403" fill="#67707d" font-family="Consolas,monospace" font-size="14">39</text>
+<text x="72" y="403" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                        </tspan><tspan fill="#d7dfec">duration</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#c792ea">const</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#ffcb6b">Duration</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">milliseconds</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#f78c6c">250</tspan><tspan fill="#d7dfec">),</tspan></text>
+<text x="24" y="428" fill="#67707d" font-family="Consolas,monospace" font-size="14">40</text>
+<text x="72" y="428" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                        </tspan><tspan fill="#d7dfec">transitionBuilder</tspan><tspan fill="#d7dfec">: (</tspan><tspan fill="#d7dfec">child</tspan><tspan fill="#d7dfec">, </tspan><tspan fill="#d7dfec">animation</tspan><tspan fill="#d7dfec">) =&gt; </tspan><tspan fill="#ffcb6b">ScaleTransition</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">scale</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#d7dfec">animation</tspan><tspan fill="#d7dfec">, </tspan><tspan fill="#d7dfec">child</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#d7dfec">child</tspan><tspan fill="#d7dfec">),</tspan></text>
+<text x="24" y="453" fill="#67707d" font-family="Consolas,monospace" font-size="14">41</text>
+<text x="72" y="453" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                        </tspan><tspan fill="#d7dfec">child</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#ffcb6b">Icon</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">isFavorite</tspan><tspan fill="#d7dfec"> ? </tspan><tspan fill="#ffcb6b">Icons</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">favorite</tspan><tspan fill="#d7dfec"> : </tspan><tspan fill="#ffcb6b">Icons</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">favorite_border</tspan><tspan fill="#d7dfec">,</tspan></text>
+<text x="24" y="478" fill="#67707d" font-family="Consolas,monospace" font-size="14">42</text>
+<text x="72" y="478" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                          </tspan><tspan fill="#d7dfec">key</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#ffcb6b">ValueKey</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">isFavorite</tspan><tspan fill="#d7dfec">), </tspan><tspan fill="#d7dfec">color</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#d7dfec">isFavorite</tspan><tspan fill="#d7dfec"> ? </tspan><tspan fill="#ffcb6b">Colors</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">red</tspan><tspan fill="#d7dfec"> : </tspan><tspan fill="#c792ea">null</tspan><tspan fill="#d7dfec">),</tspan></text>
+<text x="24" y="503" fill="#67707d" font-family="Consolas,monospace" font-size="14">43</text>
+<text x="72" y="503" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                      ),</tspan></text>
+<text x="24" y="528" fill="#67707d" font-family="Consolas,monospace" font-size="14">44</text>
+<text x="72" y="528" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                      </tspan><tspan fill="#d7dfec">onPressed</tspan><tspan fill="#d7dfec">: () =&gt; </tspan></text>
+<text x="24" y="553" fill="#67707d" font-family="Consolas,monospace" font-size="14">45</text>
+<text x="72" y="553" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                          </tspan><tspan fill="#d7dfec">context</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#c792ea">read</tspan><tspan fill="#d7dfec">&lt;</tspan><tspan fill="#ffcb6b">FavoriteProvider</tspan><tspan fill="#d7dfec">&gt;().</tspan><tspan fill="#d7dfec">toggle</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">recipe</tspan><tspan fill="#d7dfec">), </tspan></text>
+<text x="24" y="578" fill="#67707d" font-family="Consolas,monospace" font-size="14">46</text>
+<text x="72" y="578" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                    ), </tspan></text>
+<text x="24" y="603" fill="#67707d" font-family="Consolas,monospace" font-size="14">47</text>
+<text x="72" y="603" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                  ), </tspan></text>
+<text x="24" y="628" fill="#67707d" font-family="Consolas,monospace" font-size="14">48</text>
+<text x="72" y="628" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                ], </tspan></text>
+<text x="24" y="653" fill="#67707d" font-family="Consolas,monospace" font-size="14">49</text>
+<text x="72" y="653" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">              ), </tspan></text>
+<text x="24" y="678" fill="#67707d" font-family="Consolas,monospace" font-size="14">50</text>
+<text x="72" y="678" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">            ), </tspan></text>
+<text x="24" y="703" fill="#67707d" font-family="Consolas,monospace" font-size="14">51</text>
+<text x="72" y="703" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">            </tspan><tspan fill="#ffcb6b">Padding</tspan><tspan fill="#d7dfec">( </tspan></text>
+</svg>

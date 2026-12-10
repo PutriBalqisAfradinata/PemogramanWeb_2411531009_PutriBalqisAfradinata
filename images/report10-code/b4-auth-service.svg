@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1863" viewBox="0 0 1440 1863">
+<rect width="1440" height="1863" rx="14" fill="#17191f"/>
+<path d="M14 0h1412a14 14 0 0 1 14 14v32H0V14A14 14 0 0 1 14 0" fill="#282c34"/>
+<circle cx="24" cy="23" r="6.5" fill="#ff6b83"/>
+<circle cx="46" cy="23" r="6.5" fill="#ffd166"/>
+<circle cx="68" cy="23" r="6.5" fill="#71d99e"/>
+<text x="92" y="29" fill="#e8eaf0" font-family="Consolas,monospace" font-size="16" font-weight="600">lib/services/auth_service.dart  |  B4 AUTH SERVICE</text>
+<text x="24" y="78" fill="#67707d" font-family="Consolas,monospace" font-size="14">1</text>
+<text x="72" y="78" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#c792ea">import</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#a5e075">&#x27;package:firebase_auth/firebase_auth.dart&#x27;</tspan><tspan fill="#d7dfec">;</tspan></text>
+<text x="24" y="103" fill="#67707d" font-family="Consolas,monospace" font-size="14">2</text>
+<text x="72" y="103" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"></text>
+<text x="24" y="128" fill="#67707d" font-family="Consolas,monospace" font-size="14">3</text>
+<text x="72" y="128" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#c792ea">abstract</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#c792ea">interface</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#c792ea">class</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#ffcb6b">AuthService</tspan><tspan fill="#d7dfec"> {</tspan></text>
+<text x="24" y="153" fill="#67707d" font-family="Consolas,monospace" font-size="14">4</text>
+<text x="72" y="153" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#c792ea">Stream</tspan><tspan fill="#d7dfec">&lt;</tspan><tspan fill="#c792ea">String</tspan><tspan fill="#d7dfec">?&gt; </tspan><tspan fill="#d7dfec">authStateChanges</tspan><tspan fill="#d7dfec">();</tspan></text>
+<text x="24" y="178" fill="#67707d" font-family="Consolas,monospace" font-size="14">5</text>
+<text x="72" y="178" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#c792ea">String</tspan><tspan fill="#d7dfec">? </tspan><tspan fill="#c792ea">get</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">currentEmail</tspan><tspan fill="#d7dfec">;</tspan></text>
+<text x="24" y="203" fill="#67707d" font-family="Consolas,monospace" font-size="14">6</text>
+<text x="72" y="203" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#c792ea">Future</tspan><tspan fill="#d7dfec">&lt;</tspan><tspan fill="#c792ea">void</tspan><tspan fill="#d7dfec">&gt; </tspan><tspan fill="#d7dfec">signIn</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#c792ea">String</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">email</tspan><tspan fill="#d7dfec">, </tspan><tspan fill="#c792ea">String</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">password</tspan><tspan fill="#d7dfec">);</tspan></text>
+<text x="24" y="228" fill="#67707d" font-family="Consolas,monospace" font-size="14">7</text>
+<text x="72" y="228" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#c792ea">Future</tspan><tspan fill="#d7dfec">&lt;</tspan><tspan fill="#c792ea">void</tspan><tspan fill="#d7dfec">&gt; </tspan><tspan fill="#d7dfec">register</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#c792ea">String</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">email</tspan><tspan fill="#d7dfec">, </tspan><tspan fill="#c792ea">String</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">password</tspan><tspan fill="#d7dfec">);</tspan></text>
+<text x="24" y="253" fill="#67707d" font-family="Consolas,monospace" font-size="14">8</text>
+<text x="72" y="253" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#c792ea">Future</tspan><tspan fill="#d7dfec">&lt;</tspan><tspan fill="#c792ea">void</tspan><tspan fill="#d7dfec">&gt; </tspan><tspan fill="#d7dfec">signOut</tspan><tspan fill="#d7dfec">();</tspan></text>
+<text x="24" y="278" fill="#67707d" font-family="Consolas,monospace" font-size="14">9</text>
+<text x="72" y="278" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#c792ea">Future</tspan><tspan fill="#d7dfec">&lt;</tspan><tspan fill="#c792ea">void</tspan><tspan fill="#d7dfec">&gt; </tspan><tspan fill="#d7dfec">sendPasswordReset</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#c792ea">String</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">email</tspan><tspan fill="#d7dfec">);</tspan></text>
+<text x="24" y="303" fill="#67707d" font-family="Consolas,monospace" font-size="14">10</text>
+<text x="72" y="303" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">}</tspan></text>
+<text x="24" y="328" fill="#67707d" font-family="Consolas,monospace" font-size="14">11</text>
+<text x="72" y="328" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"></text>
+<text x="24" y="353" fill="#67707d" font-family="Consolas,monospace" font-size="14">12</text>
+<text x="72" y="353" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#c792ea">class</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#ffcb6b">AuthException</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#c792ea">implements</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#ffcb6b">Exception</tspan><tspan fill="#d7dfec"> {</tspan></text>
+<text x="24" y="378" fill="#67707d" font-family="Consolas,monospace" font-size="14">13</text>
+<text x="72" y="378" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#ffcb6b">AuthException</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#c792ea">this</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">message</tspan><tspan fill="#d7dfec">);</tspan></text>
+<text x="24" y="403" fill="#67707d" font-family="Consolas,monospace" font-size="14">14</text>
+<text x="72" y="403" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#c792ea">final</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#c792ea">String</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">message</tspan><tspan fill="#d7dfec">;</tspan></text>
+<text x="24" y="428" fill="#67707d" font-family="Consolas,monospace" font-size="14">15</text>
+<text x="72" y="428" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#ffd166">@override</tspan></text>
+<text x="24" y="453" fill="#67707d" font-family="Consolas,monospace" font-size="14">16</text>
+<text x="72" y="453" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#c792ea">String</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">toString</tspan><tspan fill="#d7dfec">() =&gt; </tspan><tspan fill="#d7dfec">message</tspan><tspan fill="#d7dfec">;</tspan></text>
+<text x="24" y="478" fill="#67707d" font-family="Consolas,monospace" font-size="14">17</text>
+<text x="72" y="478" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">}</tspan></text>
+<text x="24" y="503" fill="#67707d" font-family="Consolas,monospace" font-size="14">18</text>
+<text x="72" y="503" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"></text>
+<text x="24" y="528" fill="#67707d" font-family="Consolas,monospace" font-size="14">19</text>
+<text x="72" y="528" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#c792ea">class</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#ffcb6b">FirebaseAuthService</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#c792ea">implements</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#ffcb6b">AuthService</tspan><tspan fill="#d7dfec"> {</tspan></text>
+<text x="24" y="553" fill="#67707d" font-family="Consolas,monospace" font-size="14">20</text>
+<text x="72" y="553" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#ffcb6b">FirebaseAuthService</tspan><tspan fill="#d7dfec">([</tspan><tspan fill="#ffcb6b">FirebaseAuth</tspan><tspan fill="#d7dfec">? </tspan><tspan fill="#d7dfec">auth</tspan><tspan fill="#d7dfec">]) : </tspan><tspan fill="#d7dfec">_auth</tspan><tspan fill="#d7dfec"> = </tspan><tspan fill="#d7dfec">auth</tspan><tspan fill="#d7dfec"> ?? </tspan><tspan fill="#ffcb6b">FirebaseAuth</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">instance</tspan><tspan fill="#d7dfec">;</tspan></text>
+<text x="24" y="578" fill="#67707d" font-family="Consolas,monospace" font-size="14">21</text>
+<text x="72" y="578" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#c792ea">final</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#ffcb6b">FirebaseAuth</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">_auth</tspan><tspan fill="#d7dfec">;</tspan></text>
+<text x="24" y="603" fill="#67707d" font-family="Consolas,monospace" font-size="14">22</text>
+<text x="72" y="603" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"></text>
+<text x="24" y="628" fill="#67707d" font-family="Consolas,monospace" font-size="14">23</text>
+<text x="72" y="628" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#ffd166">@override</tspan></text>
+<text x="24" y="653" fill="#67707d" font-family="Consolas,monospace" font-size="14">24</text>
+<text x="72" y="653" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#c792ea">Stream</tspan><tspan fill="#d7dfec">&lt;</tspan><tspan fill="#c792ea">String</tspan><tspan fill="#d7dfec">?&gt; </tspan><tspan fill="#d7dfec">authStateChanges</tspan><tspan fill="#d7dfec">() =&gt;</tspan></text>
+<text x="24" y="678" fill="#67707d" font-family="Consolas,monospace" font-size="14">25</text>
+<text x="72" y="678" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">      </tspan><tspan fill="#d7dfec">_auth</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">authStateChanges</tspan><tspan fill="#d7dfec">().</tspan><tspan fill="#d7dfec">map</tspan><tspan fill="#d7dfec">((</tspan><tspan fill="#d7dfec">user</tspan><tspan fill="#d7dfec">) =&gt; </tspan><tspan fill="#d7dfec">user</tspan><tspan fill="#d7dfec">?.</tspan><tspan fill="#d7dfec">email</tspan><tspan fill="#d7dfec">);</tspan></text>
+<text x="24" y="703" fill="#67707d" font-family="Consolas,monospace" font-size="14">26</text>
+<text x="72" y="703" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#ffd166">@override</tspan></text>
+<text x="24" y="728" fill="#67707d" font-family="Consolas,monospace" font-size="14">27</text>
+<text x="72" y="728" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#c792ea">String</tspan><tspan fill="#d7dfec">? </tspan><tspan fill="#c792ea">get</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">currentEmail</tspan><tspan fill="#d7dfec"> =&gt; </tspan><tspan fill="#d7dfec">_auth</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">currentUser</tspan><tspan fill="#d7dfec">?.</tspan><tspan fill="#d7dfec">email</tspan><tspan fill="#d7dfec">;</tspan></text>
+<text x="24" y="753" fill="#67707d" font-family="Consolas,monospace" font-size="14">28</text>
+<text x="72" y="753" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"></text>
+<text x="24" y="778" fill="#67707d" font-family="Consolas,monospace" font-size="14">29</text>
+<text x="72" y="778" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#ffd166">@override</tspan></text>
+<text x="24" y="803" fill="#67707d" font-family="Consolas,monospace" font-size="14">30</text>
+<text x="72" y="803" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#c792ea">Future</tspan><tspan fill="#d7dfec">&lt;</tspan><tspan fill="#c792ea">void</tspan><tspan fill="#d7dfec">&gt; </tspan><tspan fill="#d7dfec">signIn</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#c792ea">String</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">email</tspan><tspan fill="#d7dfec">, </tspan><tspan fill="#c792ea">String</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">password</tspan><tspan fill="#d7dfec">) </tspan><tspan fill="#c792ea">async</tspan><tspan fill="#d7dfec"> {</tspan></text>
+<text x="24" y="828" fill="#67707d" font-family="Consolas,monospace" font-size="14">31</text>
+<text x="72" y="828" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    </tspan><tspan fill="#c792ea">try</tspan><tspan fill="#d7dfec"> {</tspan></text>
+<text x="24" y="853" fill="#67707d" font-family="Consolas,monospace" font-size="14">32</text>
+<text x="72" y="853" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">      </tspan><tspan fill="#c792ea">await</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">_auth</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">signInWithEmailAndPassword</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">email</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#d7dfec">email</tspan><tspan fill="#d7dfec">, </tspan><tspan fill="#d7dfec">password</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#d7dfec">password</tspan><tspan fill="#d7dfec">);</tspan></text>
+<text x="24" y="878" fill="#67707d" font-family="Consolas,monospace" font-size="14">33</text>
+<text x="72" y="878" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    } </tspan><tspan fill="#c792ea">on</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#ffcb6b">FirebaseAuthException</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#c792ea">catch</tspan><tspan fill="#d7dfec"> (</tspan><tspan fill="#d7dfec">e</tspan><tspan fill="#d7dfec">) {</tspan></text>
+<text x="24" y="903" fill="#67707d" font-family="Consolas,monospace" font-size="14">34</text>
+<text x="72" y="903" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">      </tspan><tspan fill="#c792ea">throw</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#ffcb6b">AuthException</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">messageFor</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">e</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">code</tspan><tspan fill="#d7dfec">));</tspan></text>
+<text x="24" y="928" fill="#67707d" font-family="Consolas,monospace" font-size="14">35</text>
+<text x="72" y="928" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    }</tspan></text>
+<text x="24" y="953" fill="#67707d" font-family="Consolas,monospace" font-size="14">36</text>
+<text x="72" y="953" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  }</tspan></text>
+<text x="24" y="978" fill="#67707d" font-family="Consolas,monospace" font-size="14">37</text>
+<text x="72" y="978" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"></text>
+<text x="24" y="1003" fill="#67707d" font-family="Consolas,monospace" font-size="14">38</text>
+<text x="72" y="1003" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#ffd166">@override</tspan></text>
+<text x="24" y="1028" fill="#67707d" font-family="Consolas,monospace" font-size="14">39</text>
+<text x="72" y="1028" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#c792ea">Future</tspan><tspan fill="#d7dfec">&lt;</tspan><tspan fill="#c792ea">void</tspan><tspan fill="#d7dfec">&gt; </tspan><tspan fill="#d7dfec">register</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#c792ea">String</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">email</tspan><tspan fill="#d7dfec">, </tspan><tspan fill="#c792ea">String</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">password</tspan><tspan fill="#d7dfec">) </tspan><tspan fill="#c792ea">async</tspan><tspan fill="#d7dfec"> {</tspan></text>
+<text x="24" y="1053" fill="#67707d" font-family="Consolas,monospace" font-size="14">40</text>
+<text x="72" y="1053" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    </tspan><tspan fill="#c792ea">try</tspan><tspan fill="#d7dfec"> {</tspan></text>
+<text x="24" y="1078" fill="#67707d" font-family="Consolas,monospace" font-size="14">41</text>
+<text x="72" y="1078" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">      </tspan><tspan fill="#c792ea">await</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">_auth</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">createUserWithEmailAndPassword</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">email</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#d7dfec">email</tspan><tspan fill="#d7dfec">, </tspan><tspan fill="#d7dfec">password</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#d7dfec">password</tspan><tspan fill="#d7dfec">);</tspan></text>
+<text x="24" y="1103" fill="#67707d" font-family="Consolas,monospace" font-size="14">42</text>
+<text x="72" y="1103" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    } </tspan><tspan fill="#c792ea">on</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#ffcb6b">FirebaseAuthException</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#c792ea">catch</tspan><tspan fill="#d7dfec"> (</tspan><tspan fill="#d7dfec">e</tspan><tspan fill="#d7dfec">) {</tspan></text>
+<text x="24" y="1128" fill="#67707d" font-family="Consolas,monospace" font-size="14">43</text>
+<text x="72" y="1128" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">      </tspan><tspan fill="#c792ea">throw</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#ffcb6b">AuthException</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">messageFor</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">e</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">code</tspan><tspan fill="#d7dfec">));</tspan></text>
+<text x="24" y="1153" fill="#67707d" font-family="Consolas,monospace" font-size="14">44</text>
+<text x="72" y="1153" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    }</tspan></text>
+<text x="24" y="1178" fill="#67707d" font-family="Consolas,monospace" font-size="14">45</text>
+<text x="72" y="1178" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  }</tspan></text>
+<text x="24" y="1203" fill="#67707d" font-family="Consolas,monospace" font-size="14">46</text>
+<text x="72" y="1203" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"></text>
+<text x="24" y="1228" fill="#67707d" font-family="Consolas,monospace" font-size="14">47</text>
+<text x="72" y="1228" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#ffd166">@override</tspan></text>
+<text x="24" y="1253" fill="#67707d" font-family="Consolas,monospace" font-size="14">48</text>
+<text x="72" y="1253" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#c792ea">Future</tspan><tspan fill="#d7dfec">&lt;</tspan><tspan fill="#c792ea">void</tspan><tspan fill="#d7dfec">&gt; </tspan><tspan fill="#d7dfec">sendPasswordReset</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#c792ea">String</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">email</tspan><tspan fill="#d7dfec">) </tspan><tspan fill="#c792ea">async</tspan><tspan fill="#d7dfec"> {</tspan></text>
+<text x="24" y="1278" fill="#67707d" font-family="Consolas,monospace" font-size="14">49</text>
+<text x="72" y="1278" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    </tspan><tspan fill="#c792ea">try</tspan><tspan fill="#d7dfec"> {</tspan></text>
+<text x="24" y="1303" fill="#67707d" font-family="Consolas,monospace" font-size="14">50</text>
+<text x="72" y="1303" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">      </tspan><tspan fill="#c792ea">await</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">_auth</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">sendPasswordResetEmail</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">email</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#d7dfec">email</tspan><tspan fill="#d7dfec">);</tspan></text>
+<text x="24" y="1328" fill="#67707d" font-family="Consolas,monospace" font-size="14">51</text>
+<text x="72" y="1328" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    } </tspan><tspan fill="#c792ea">on</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#ffcb6b">FirebaseAuthException</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#c792ea">catch</tspan><tspan fill="#d7dfec"> (</tspan><tspan fill="#d7dfec">e</tspan><tspan fill="#d7dfec">) {</tspan></text>
+<text x="24" y="1353" fill="#67707d" font-family="Consolas,monospace" font-size="14">52</text>
+<text x="72" y="1353" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">      </tspan><tspan fill="#c792ea">throw</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#ffcb6b">AuthException</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">messageFor</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">e</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">code</tspan><tspan fill="#d7dfec">));</tspan></text>
+<text x="24" y="1378" fill="#67707d" font-family="Consolas,monospace" font-size="14">53</text>
+<text x="72" y="1378" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    }</tspan></text>
+<text x="24" y="1403" fill="#67707d" font-family="Consolas,monospace" font-size="14">54</text>
+<text x="72" y="1403" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  }</tspan></text>
+<text x="24" y="1428" fill="#67707d" font-family="Consolas,monospace" font-size="14">55</text>
+<text x="72" y="1428" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"></text>
+<text x="24" y="1453" fill="#67707d" font-family="Consolas,monospace" font-size="14">56</text>
+<text x="72" y="1453" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#ffd166">@override</tspan></text>
+<text x="24" y="1478" fill="#67707d" font-family="Consolas,monospace" font-size="14">57</text>
+<text x="72" y="1478" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#c792ea">Future</tspan><tspan fill="#d7dfec">&lt;</tspan><tspan fill="#c792ea">void</tspan><tspan fill="#d7dfec">&gt; </tspan><tspan fill="#d7dfec">signOut</tspan><tspan fill="#d7dfec">() =&gt; </tspan><tspan fill="#d7dfec">_auth</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">signOut</tspan><tspan fill="#d7dfec">();</tspan></text>
+<text x="24" y="1503" fill="#67707d" font-family="Consolas,monospace" font-size="14">58</text>
+<text x="72" y="1503" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"></text>
+<text x="24" y="1528" fill="#67707d" font-family="Consolas,monospace" font-size="14">59</text>
+<text x="72" y="1528" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#c792ea">static</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#c792ea">String</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">messageFor</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#c792ea">String</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">code</tspan><tspan fill="#d7dfec">) =&gt; </tspan><tspan fill="#c792ea">switch</tspan><tspan fill="#d7dfec"> (</tspan><tspan fill="#d7dfec">code</tspan><tspan fill="#d7dfec">) {</tspan></text>
+<text x="24" y="1553" fill="#67707d" font-family="Consolas,monospace" font-size="14">60</text>
+<text x="72" y="1553" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    </tspan><tspan fill="#a5e075">&#x27;invalid-email&#x27;</tspan><tspan fill="#d7dfec"> =&gt; </tspan><tspan fill="#a5e075">&#x27;Format email tidak valid.&#x27;</tspan><tspan fill="#d7dfec">,</tspan></text>
+<text x="24" y="1578" fill="#67707d" font-family="Consolas,monospace" font-size="14">61</text>
+<text x="72" y="1578" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    </tspan><tspan fill="#a5e075">&#x27;invalid-credential&#x27;</tspan><tspan fill="#d7dfec"> || </tspan><tspan fill="#a5e075">&#x27;wrong-password&#x27;</tspan><tspan fill="#d7dfec"> || </tspan><tspan fill="#a5e075">&#x27;user-not-found&#x27;</tspan><tspan fill="#d7dfec"> =&gt;</tspan></text>
+<text x="24" y="1603" fill="#67707d" font-family="Consolas,monospace" font-size="14">62</text>
+<text x="72" y="1603" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">      </tspan><tspan fill="#a5e075">&#x27;Email atau password salah.&#x27;</tspan><tspan fill="#d7dfec">,</tspan></text>
+<text x="24" y="1628" fill="#67707d" font-family="Consolas,monospace" font-size="14">63</text>
+<text x="72" y="1628" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    </tspan><tspan fill="#a5e075">&#x27;user-disabled&#x27;</tspan><tspan fill="#d7dfec"> =&gt; </tspan><tspan fill="#a5e075">&#x27;Akun ini dinonaktifkan.&#x27;</tspan><tspan fill="#d7dfec">,</tspan></text>
+<text x="24" y="1653" fill="#67707d" font-family="Consolas,monospace" font-size="14">64</text>
+<text x="72" y="1653" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    </tspan><tspan fill="#a5e075">&#x27;operation-not-allowed&#x27;</tspan><tspan fill="#d7dfec"> =&gt; </tspan><tspan fill="#a5e075">&#x27;Login email/password belum diaktifkan di Firebase Console.&#x27;</tspan><tspan fill="#d7dfec">,</tspan></text>
+<text x="24" y="1678" fill="#67707d" font-family="Consolas,monospace" font-size="14">65</text>
+<text x="72" y="1678" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    </tspan><tspan fill="#a5e075">&#x27;email-already-in-use&#x27;</tspan><tspan fill="#d7dfec"> =&gt; </tspan><tspan fill="#a5e075">&#x27;Email sudah terdaftar. Silakan masuk.&#x27;</tspan><tspan fill="#d7dfec">,</tspan></text>
+<text x="24" y="1703" fill="#67707d" font-family="Consolas,monospace" font-size="14">66</text>
+<text x="72" y="1703" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    </tspan><tspan fill="#a5e075">&#x27;weak-password&#x27;</tspan><tspan fill="#d7dfec"> =&gt; </tspan><tspan fill="#a5e075">&#x27;Password terlalu lemah (minimal 6 karakter).&#x27;</tspan><tspan fill="#d7dfec">,</tspan></text>
+<text x="24" y="1728" fill="#67707d" font-family="Consolas,monospace" font-size="14">67</text>
+<text x="72" y="1728" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    </tspan><tspan fill="#a5e075">&#x27;too-many-requests&#x27;</tspan><tspan fill="#d7dfec"> =&gt; </tspan><tspan fill="#a5e075">&#x27;Terlalu banyak percobaan. Coba lagi beberapa saat lagi.&#x27;</tspan><tspan fill="#d7dfec">,</tspan></text>
+<text x="24" y="1753" fill="#67707d" font-family="Consolas,monospace" font-size="14">68</text>
+<text x="72" y="1753" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    </tspan><tspan fill="#a5e075">&#x27;network-request-failed&#x27;</tspan><tspan fill="#d7dfec"> =&gt; </tspan><tspan fill="#a5e075">&#x27;Tidak ada koneksi internet.&#x27;</tspan><tspan fill="#d7dfec">,</tspan></text>
+<text x="24" y="1778" fill="#67707d" font-family="Consolas,monospace" font-size="14">69</text>
+<text x="72" y="1778" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    </tspan><tspan fill="#d7dfec">_</tspan><tspan fill="#d7dfec"> =&gt; </tspan><tspan fill="#a5e075">&#x27;Terjadi kesalahan ($code).&#x27;</tspan><tspan fill="#d7dfec">,</tspan></text>
+<text x="24" y="1803" fill="#67707d" font-family="Consolas,monospace" font-size="14">70</text>
+<text x="72" y="1803" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  };</tspan></text>
+<text x="24" y="1828" fill="#67707d" font-family="Consolas,monospace" font-size="14">71</text>
+<text x="72" y="1828" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">}</tspan></text>
+</svg>

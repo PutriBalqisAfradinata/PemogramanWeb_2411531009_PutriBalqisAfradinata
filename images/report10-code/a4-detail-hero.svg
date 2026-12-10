@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1063" viewBox="0 0 1440 1063">
+<rect width="1440" height="1063" rx="14" fill="#17191f"/>
+<path d="M14 0h1412a14 14 0 0 1 14 14v32H0V14A14 14 0 0 1 14 0" fill="#282c34"/>
+<circle cx="24" cy="23" r="6.5" fill="#ff6b83"/>
+<circle cx="46" cy="23" r="6.5" fill="#ffd166"/>
+<circle cx="68" cy="23" r="6.5" fill="#71d99e"/>
+<text x="92" y="29" fill="#e8eaf0" font-family="Consolas,monospace" font-size="16" font-weight="600">lib/pages/detail_page.dart  |  A4 DETAIL HERO</text>
+<text x="24" y="78" fill="#67707d" font-family="Consolas,monospace" font-size="14">162</text>
+<text x="72" y="78" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">          </tspan><tspan fill="#ffcb6b">SliverAppBar</tspan><tspan fill="#d7dfec">(</tspan></text>
+<text x="24" y="103" fill="#67707d" font-family="Consolas,monospace" font-size="14">163</text>
+<text x="72" y="103" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">            </tspan><tspan fill="#d7dfec">pinned</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#c792ea">true</tspan><tspan fill="#d7dfec">,</tspan></text>
+<text x="24" y="128" fill="#67707d" font-family="Consolas,monospace" font-size="14">164</text>
+<text x="72" y="128" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">            </tspan><tspan fill="#d7dfec">expandedHeight</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#f78c6c">260</tspan><tspan fill="#d7dfec">,</tspan></text>
+<text x="24" y="153" fill="#67707d" font-family="Consolas,monospace" font-size="14">165</text>
+<text x="72" y="153" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">            </tspan><tspan fill="#d7dfec">title</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#ffcb6b">Text</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">recipe</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">name</tspan><tspan fill="#d7dfec">),</tspan></text>
+<text x="24" y="178" fill="#67707d" font-family="Consolas,monospace" font-size="14">166</text>
+<text x="72" y="178" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">            </tspan><tspan fill="#d7dfec">actions</tspan><tspan fill="#d7dfec">: [</tspan></text>
+<text x="24" y="203" fill="#67707d" font-family="Consolas,monospace" font-size="14">167</text>
+<text x="72" y="203" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">              </tspan><tspan fill="#ffcb6b">IconButton</tspan><tspan fill="#d7dfec">(</tspan></text>
+<text x="24" y="228" fill="#67707d" font-family="Consolas,monospace" font-size="14">168</text>
+<text x="72" y="228" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                </tspan><tspan fill="#d7dfec">icon</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#ffcb6b">Icon</tspan><tspan fill="#d7dfec">(</tspan></text>
+<text x="24" y="253" fill="#67707d" font-family="Consolas,monospace" font-size="14">169</text>
+<text x="72" y="253" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                  </tspan><tspan fill="#d7dfec">isFavorite</tspan><tspan fill="#d7dfec"> ? </tspan><tspan fill="#ffcb6b">Icons</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">favorite</tspan><tspan fill="#d7dfec"> : </tspan><tspan fill="#ffcb6b">Icons</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">favorite_border</tspan><tspan fill="#d7dfec">,</tspan></text>
+<text x="24" y="278" fill="#67707d" font-family="Consolas,monospace" font-size="14">170</text>
+<text x="72" y="278" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                  </tspan><tspan fill="#d7dfec">color</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#d7dfec">isFavorite</tspan><tspan fill="#d7dfec"> ? </tspan><tspan fill="#ffcb6b">Colors</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">red</tspan><tspan fill="#d7dfec"> : </tspan><tspan fill="#c792ea">null</tspan><tspan fill="#d7dfec">,</tspan></text>
+<text x="24" y="303" fill="#67707d" font-family="Consolas,monospace" font-size="14">171</text>
+<text x="72" y="303" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                ),</tspan></text>
+<text x="24" y="328" fill="#67707d" font-family="Consolas,monospace" font-size="14">172</text>
+<text x="72" y="328" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                </tspan><tspan fill="#d7dfec">onPressed</tspan><tspan fill="#d7dfec">: () {</tspan></text>
+<text x="24" y="353" fill="#67707d" font-family="Consolas,monospace" font-size="14">173</text>
+<text x="72" y="353" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                  </tspan><tspan fill="#d7dfec">context</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#c792ea">read</tspan><tspan fill="#d7dfec">&lt;</tspan><tspan fill="#ffcb6b">FavoriteProvider</tspan><tspan fill="#d7dfec">&gt;().</tspan><tspan fill="#d7dfec">toggle</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">recipe</tspan><tspan fill="#d7dfec">);</tspan></text>
+<text x="24" y="378" fill="#67707d" font-family="Consolas,monospace" font-size="14">174</text>
+<text x="72" y="378" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                },</tspan></text>
+<text x="24" y="403" fill="#67707d" font-family="Consolas,monospace" font-size="14">175</text>
+<text x="72" y="403" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">              ),</tspan></text>
+<text x="24" y="428" fill="#67707d" font-family="Consolas,monospace" font-size="14">176</text>
+<text x="72" y="428" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">              </tspan><tspan fill="#ffcb6b">PopupMenuButton</tspan><tspan fill="#d7dfec">&lt;</tspan><tspan fill="#c792ea">String</tspan><tspan fill="#d7dfec">&gt;(</tspan></text>
+<text x="24" y="453" fill="#67707d" font-family="Consolas,monospace" font-size="14">177</text>
+<text x="72" y="453" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                </tspan><tspan fill="#d7dfec">tooltip</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#a5e075">&#x27;Aksi resep&#x27;</tspan><tspan fill="#d7dfec">,</tspan></text>
+<text x="24" y="478" fill="#67707d" font-family="Consolas,monospace" font-size="14">178</text>
+<text x="72" y="478" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                </tspan><tspan fill="#d7dfec">onSelected</tspan><tspan fill="#d7dfec">: (</tspan><tspan fill="#d7dfec">action</tspan><tspan fill="#d7dfec">) {</tspan></text>
+<text x="24" y="503" fill="#67707d" font-family="Consolas,monospace" font-size="14">179</text>
+<text x="72" y="503" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                  </tspan><tspan fill="#c792ea">if</tspan><tspan fill="#d7dfec"> (</tspan><tspan fill="#d7dfec">action</tspan><tspan fill="#d7dfec"> == </tspan><tspan fill="#a5e075">&#x27;rename&#x27;</tspan><tspan fill="#d7dfec">) {</tspan></text>
+<text x="24" y="528" fill="#67707d" font-family="Consolas,monospace" font-size="14">180</text>
+<text x="72" y="528" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                    </tspan><tspan fill="#d7dfec">_renameRecipe</tspan><tspan fill="#d7dfec">();</tspan></text>
+<text x="24" y="553" fill="#67707d" font-family="Consolas,monospace" font-size="14">181</text>
+<text x="72" y="553" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                  } </tspan><tspan fill="#c792ea">else</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#c792ea">if</tspan><tspan fill="#d7dfec"> (</tspan><tspan fill="#d7dfec">action</tspan><tspan fill="#d7dfec"> == </tspan><tspan fill="#a5e075">&#x27;delete&#x27;</tspan><tspan fill="#d7dfec">) {</tspan></text>
+<text x="24" y="578" fill="#67707d" font-family="Consolas,monospace" font-size="14">182</text>
+<text x="72" y="578" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                    </tspan><tspan fill="#d7dfec">_deleteRecipe</tspan><tspan fill="#d7dfec">();</tspan></text>
+<text x="24" y="603" fill="#67707d" font-family="Consolas,monospace" font-size="14">183</text>
+<text x="72" y="603" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                  }</tspan></text>
+<text x="24" y="628" fill="#67707d" font-family="Consolas,monospace" font-size="14">184</text>
+<text x="72" y="628" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                },</tspan></text>
+<text x="24" y="653" fill="#67707d" font-family="Consolas,monospace" font-size="14">185</text>
+<text x="72" y="653" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                </tspan><tspan fill="#d7dfec">itemBuilder</tspan><tspan fill="#d7dfec">: (</tspan><tspan fill="#d7dfec">context</tspan><tspan fill="#d7dfec">) =&gt; </tspan><tspan fill="#c792ea">const</tspan><tspan fill="#d7dfec"> [</tspan></text>
+<text x="24" y="678" fill="#67707d" font-family="Consolas,monospace" font-size="14">186</text>
+<text x="72" y="678" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                  </tspan><tspan fill="#ffcb6b">PopupMenuItem</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">value</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#a5e075">&#x27;rename&#x27;</tspan><tspan fill="#d7dfec">, </tspan><tspan fill="#d7dfec">child</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#ffcb6b">Text</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#a5e075">&#x27;Ubah nama&#x27;</tspan><tspan fill="#d7dfec">)),</tspan></text>
+<text x="24" y="703" fill="#67707d" font-family="Consolas,monospace" font-size="14">187</text>
+<text x="72" y="703" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                  </tspan><tspan fill="#ffcb6b">PopupMenuItem</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">value</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#a5e075">&#x27;delete&#x27;</tspan><tspan fill="#d7dfec">, </tspan><tspan fill="#d7dfec">child</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#ffcb6b">Text</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#a5e075">&#x27;Hapus resep&#x27;</tspan><tspan fill="#d7dfec">)),</tspan></text>
+<text x="24" y="728" fill="#67707d" font-family="Consolas,monospace" font-size="14">188</text>
+<text x="72" y="728" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                ],</tspan></text>
+<text x="24" y="753" fill="#67707d" font-family="Consolas,monospace" font-size="14">189</text>
+<text x="72" y="753" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">              ),</tspan></text>
+<text x="24" y="778" fill="#67707d" font-family="Consolas,monospace" font-size="14">190</text>
+<text x="72" y="778" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">            ],</tspan></text>
+<text x="24" y="803" fill="#67707d" font-family="Consolas,monospace" font-size="14">191</text>
+<text x="72" y="803" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">            </tspan><tspan fill="#d7dfec">flexibleSpace</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#ffcb6b">FlexibleSpaceBar</tspan><tspan fill="#d7dfec">(</tspan></text>
+<text x="24" y="828" fill="#67707d" font-family="Consolas,monospace" font-size="14">192</text>
+<text x="72" y="828" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">              </tspan><tspan fill="#d7dfec">background</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#ffcb6b">GestureDetector</tspan><tspan fill="#d7dfec">(</tspan></text>
+<text x="24" y="853" fill="#67707d" font-family="Consolas,monospace" font-size="14">193</text>
+<text x="72" y="853" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                </tspan><tspan fill="#d7dfec">onDoubleTap</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#d7dfec">_doubleTapFavorite</tspan><tspan fill="#d7dfec">,</tspan></text>
+<text x="24" y="878" fill="#67707d" font-family="Consolas,monospace" font-size="14">194</text>
+<text x="72" y="878" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                </tspan><tspan fill="#d7dfec">child</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#ffcb6b">Stack</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">fit</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#ffcb6b">StackFit</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">expand</tspan><tspan fill="#d7dfec">, </tspan><tspan fill="#d7dfec">children</tspan><tspan fill="#d7dfec">: [</tspan></text>
+<text x="24" y="903" fill="#67707d" font-family="Consolas,monospace" font-size="14">195</text>
+<text x="72" y="903" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                  </tspan><tspan fill="#ffcb6b">RecipeHero</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">recipeId</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#d7dfec">recipe</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">id</tspan><tspan fill="#d7dfec">, </tspan><tspan fill="#d7dfec">child</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#ffcb6b">RecipeImage</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">url</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#d7dfec">recipe</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">image</tspan><tspan fill="#d7dfec">)),</tspan></text>
+<text x="24" y="928" fill="#67707d" font-family="Consolas,monospace" font-size="14">196</text>
+<text x="72" y="928" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                  </tspan><tspan fill="#ffcb6b">Center</tspan><tspan fill="#d7dfec">(</tspan></text>
+<text x="24" y="953" fill="#67707d" font-family="Consolas,monospace" font-size="14">197</text>
+<text x="72" y="953" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                    </tspan><tspan fill="#d7dfec">child</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#ffcb6b">FadeTransition</tspan><tspan fill="#d7dfec">(</tspan></text>
+<text x="24" y="978" fill="#67707d" font-family="Consolas,monospace" font-size="14">198</text>
+<text x="72" y="978" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                      </tspan><tspan fill="#d7dfec">opacity</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#d7dfec">_heartOpacity</tspan><tspan fill="#d7dfec">,</tspan></text>
+<text x="24" y="1003" fill="#67707d" font-family="Consolas,monospace" font-size="14">199</text>
+<text x="72" y="1003" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                      </tspan><tspan fill="#d7dfec">child</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#ffcb6b">ScaleTransition</tspan><tspan fill="#d7dfec">(</tspan></text>
+<text x="24" y="1028" fill="#67707d" font-family="Consolas,monospace" font-size="14">200</text>
+<text x="72" y="1028" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                        </tspan><tspan fill="#d7dfec">scale</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#d7dfec">_heartScale</tspan><tspan fill="#d7dfec">,</tspan></text>
+</svg>

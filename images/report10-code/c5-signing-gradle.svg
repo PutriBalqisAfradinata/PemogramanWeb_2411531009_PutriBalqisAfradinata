@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="788" viewBox="0 0 1440 788">
+<rect width="1440" height="788" rx="14" fill="#17191f"/>
+<path d="M14 0h1412a14 14 0 0 1 14 14v32H0V14A14 14 0 0 1 14 0" fill="#282c34"/>
+<circle cx="24" cy="23" r="6.5" fill="#ff6b83"/>
+<circle cx="46" cy="23" r="6.5" fill="#ffd166"/>
+<circle cx="68" cy="23" r="6.5" fill="#71d99e"/>
+<text x="92" y="29" fill="#e8eaf0" font-family="Consolas,monospace" font-size="16" font-weight="600">android/app/build.gradle.kts  |  C5 RELEASE SIGNING</text>
+<text x="24" y="78" fill="#67707d" font-family="Consolas,monospace" font-size="14">10</text>
+<text x="72" y="78" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    </tspan><tspan fill="#d7dfec">id</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#a5e075">&quot;dev.flutter.flutter-gradle-plugin&quot;</tspan><tspan fill="#d7dfec">)</tspan></text>
+<text x="24" y="103" fill="#67707d" font-family="Consolas,monospace" font-size="14">11</text>
+<text x="72" y="103" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">}</tspan></text>
+<text x="24" y="128" fill="#67707d" font-family="Consolas,monospace" font-size="14">12</text>
+<text x="72" y="128" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"></text>
+<text x="24" y="153" fill="#67707d" font-family="Consolas,monospace" font-size="14">13</text>
+<text x="72" y="153" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#c792ea">val</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">keystoreProperties</tspan><tspan fill="#d7dfec"> = </tspan><tspan fill="#ffcb6b">Properties</tspan><tspan fill="#d7dfec">()</tspan></text>
+<text x="24" y="178" fill="#67707d" font-family="Consolas,monospace" font-size="14">14</text>
+<text x="72" y="178" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#c792ea">val</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">keystorePropertiesFile</tspan><tspan fill="#d7dfec"> = </tspan><tspan fill="#d7dfec">rootProject</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">file</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#a5e075">&quot;key.properties&quot;</tspan><tspan fill="#d7dfec">)</tspan></text>
+<text x="24" y="203" fill="#67707d" font-family="Consolas,monospace" font-size="14">15</text>
+<text x="72" y="203" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#c792ea">if</tspan><tspan fill="#d7dfec"> (</tspan><tspan fill="#d7dfec">keystorePropertiesFile</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">exists</tspan><tspan fill="#d7dfec">()) {</tspan></text>
+<text x="24" y="228" fill="#67707d" font-family="Consolas,monospace" font-size="14">...</text>
+<text x="72" y="228" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  ...</tspan></text>
+<text x="24" y="253" fill="#67707d" font-family="Consolas,monospace" font-size="14">41</text>
+<text x="72" y="253" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">        </tspan><tspan fill="#d7dfec">versionName</tspan><tspan fill="#d7dfec"> = </tspan><tspan fill="#d7dfec">flutter</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">versionName</tspan></text>
+<text x="24" y="278" fill="#67707d" font-family="Consolas,monospace" font-size="14">42</text>
+<text x="72" y="278" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    }</tspan></text>
+<text x="24" y="303" fill="#67707d" font-family="Consolas,monospace" font-size="14">43</text>
+<text x="72" y="303" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"></text>
+<text x="24" y="328" fill="#67707d" font-family="Consolas,monospace" font-size="14">44</text>
+<text x="72" y="328" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    </tspan><tspan fill="#d7dfec">signingConfigs</tspan><tspan fill="#d7dfec"> {</tspan></text>
+<text x="24" y="353" fill="#67707d" font-family="Consolas,monospace" font-size="14">45</text>
+<text x="72" y="353" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">        </tspan><tspan fill="#c792ea">if</tspan><tspan fill="#d7dfec"> (</tspan><tspan fill="#d7dfec">keystorePropertiesFile</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">exists</tspan><tspan fill="#d7dfec">()) {</tspan></text>
+<text x="24" y="378" fill="#67707d" font-family="Consolas,monospace" font-size="14">46</text>
+<text x="72" y="378" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">            </tspan><tspan fill="#d7dfec">create</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#a5e075">&quot;release&quot;</tspan><tspan fill="#d7dfec">) {</tspan></text>
+<text x="24" y="403" fill="#67707d" font-family="Consolas,monospace" font-size="14">47</text>
+<text x="72" y="403" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                </tspan><tspan fill="#d7dfec">keyAlias</tspan><tspan fill="#d7dfec"> = </tspan><tspan fill="#d7dfec">keystoreProperties</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">getProperty</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#a5e075">&quot;keyAlias&quot;</tspan><tspan fill="#d7dfec">)</tspan></text>
+<text x="24" y="428" fill="#67707d" font-family="Consolas,monospace" font-size="14">48</text>
+<text x="72" y="428" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                </tspan><tspan fill="#d7dfec">keyPassword</tspan><tspan fill="#d7dfec"> = </tspan><tspan fill="#d7dfec">keystoreProperties</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">getProperty</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#a5e075">&quot;keyPassword&quot;</tspan><tspan fill="#d7dfec">)</tspan></text>
+<text x="24" y="453" fill="#67707d" font-family="Consolas,monospace" font-size="14">49</text>
+<text x="72" y="453" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                </tspan><tspan fill="#d7dfec">storeFile</tspan><tspan fill="#d7dfec"> = </tspan><tspan fill="#d7dfec">keystoreProperties</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">getProperty</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#a5e075">&quot;storeFile&quot;</tspan><tspan fill="#d7dfec">)?.</tspan><tspan fill="#d7dfec">let</tspan><tspan fill="#d7dfec"> { </tspan><tspan fill="#d7dfec">file</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#d7dfec">it</tspan><tspan fill="#d7dfec">) }</tspan></text>
+<text x="24" y="478" fill="#67707d" font-family="Consolas,monospace" font-size="14">50</text>
+<text x="72" y="478" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                </tspan><tspan fill="#d7dfec">storePassword</tspan><tspan fill="#d7dfec"> = </tspan><tspan fill="#d7dfec">keystoreProperties</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">getProperty</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#a5e075">&quot;storePassword&quot;</tspan><tspan fill="#d7dfec">)</tspan></text>
+<text x="24" y="503" fill="#67707d" font-family="Consolas,monospace" font-size="14">51</text>
+<text x="72" y="503" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">            }</tspan></text>
+<text x="24" y="528" fill="#67707d" font-family="Consolas,monospace" font-size="14">52</text>
+<text x="72" y="528" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">        }</tspan></text>
+<text x="24" y="553" fill="#67707d" font-family="Consolas,monospace" font-size="14">53</text>
+<text x="72" y="553" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    }</tspan></text>
+<text x="24" y="578" fill="#67707d" font-family="Consolas,monospace" font-size="14">54</text>
+<text x="72" y="578" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"></text>
+<text x="24" y="603" fill="#67707d" font-family="Consolas,monospace" font-size="14">55</text>
+<text x="72" y="603" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    </tspan><tspan fill="#d7dfec">buildTypes</tspan><tspan fill="#d7dfec"> {</tspan></text>
+<text x="24" y="628" fill="#67707d" font-family="Consolas,monospace" font-size="14">56</text>
+<text x="72" y="628" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">        </tspan><tspan fill="#d7dfec">release</tspan><tspan fill="#d7dfec"> {</tspan></text>
+<text x="24" y="653" fill="#67707d" font-family="Consolas,monospace" font-size="14">57</text>
+<text x="72" y="653" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">            </tspan><tspan fill="#d7dfec">signingConfig</tspan><tspan fill="#d7dfec"> = </tspan><tspan fill="#c792ea">if</tspan><tspan fill="#d7dfec"> (</tspan><tspan fill="#d7dfec">keystorePropertiesFile</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">exists</tspan><tspan fill="#d7dfec">()) {</tspan></text>
+<text x="24" y="678" fill="#67707d" font-family="Consolas,monospace" font-size="14">58</text>
+<text x="72" y="678" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                </tspan><tspan fill="#d7dfec">signingConfigs</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">getByName</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#a5e075">&quot;release&quot;</tspan><tspan fill="#d7dfec">)</tspan></text>
+<text x="24" y="703" fill="#67707d" font-family="Consolas,monospace" font-size="14">59</text>
+<text x="72" y="703" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">            } </tspan><tspan fill="#c792ea">else</tspan><tspan fill="#d7dfec"> {</tspan></text>
+<text x="24" y="728" fill="#67707d" font-family="Consolas,monospace" font-size="14">60</text>
+<text x="72" y="728" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">                </tspan><tspan fill="#d7dfec">signingConfigs</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">getByName</tspan><tspan fill="#d7dfec">(</tspan><tspan fill="#a5e075">&quot;debug&quot;</tspan><tspan fill="#d7dfec">)</tspan></text>
+<text x="24" y="753" fill="#67707d" font-family="Consolas,monospace" font-size="14">61</text>
+<text x="72" y="753" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">            }</tspan></text>
+</svg>

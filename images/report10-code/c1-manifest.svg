@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="338" viewBox="0 0 1440 338">
+<rect width="1440" height="338" rx="14" fill="#17191f"/>
+<path d="M14 0h1412a14 14 0 0 1 14 14v32H0V14A14 14 0 0 1 14 0" fill="#282c34"/>
+<circle cx="24" cy="23" r="6.5" fill="#ff6b83"/>
+<circle cx="46" cy="23" r="6.5" fill="#ffd166"/>
+<circle cx="68" cy="23" r="6.5" fill="#71d99e"/>
+<text x="92" y="29" fill="#e8eaf0" font-family="Consolas,monospace" font-size="16" font-weight="600">android/app/src/main/AndroidManifest.xml  |  C1 INTERNET &amp; LABEL</text>
+<text x="24" y="78" fill="#67707d" font-family="Consolas,monospace" font-size="14">1</text>
+<text x="72" y="78" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">&lt;</tspan><tspan fill="#d7dfec">manifest</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">xmlns</tspan><tspan fill="#d7dfec">:</tspan><tspan fill="#d7dfec">android</tspan><tspan fill="#d7dfec">=</tspan><tspan fill="#a5e075">&quot;http://schemas.android.com/apk/res/android&quot;</tspan><tspan fill="#d7dfec">&gt;</tspan></text>
+<text x="24" y="103" fill="#67707d" font-family="Consolas,monospace" font-size="14">2</text>
+<text x="72" y="103" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    &lt;</tspan><tspan fill="#d7dfec">uses</tspan><tspan fill="#d7dfec">-</tspan><tspan fill="#d7dfec">permission</tspan><tspan fill="#d7dfec"> </tspan><tspan fill="#d7dfec">android</tspan><tspan fill="#d7dfec">:</tspan><tspan fill="#d7dfec">name</tspan><tspan fill="#d7dfec">=</tspan><tspan fill="#a5e075">&quot;android.permission.INTERNET&quot;</tspan><tspan fill="#d7dfec">/&gt;</tspan></text>
+<text x="24" y="128" fill="#67707d" font-family="Consolas,monospace" font-size="14">3</text>
+<text x="72" y="128" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"></text>
+<text x="24" y="153" fill="#67707d" font-family="Consolas,monospace" font-size="14">4</text>
+<text x="72" y="153" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">    &lt;</tspan><tspan fill="#d7dfec">application</tspan></text>
+<text x="24" y="178" fill="#67707d" font-family="Consolas,monospace" font-size="14">5</text>
+<text x="72" y="178" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">        </tspan><tspan fill="#d7dfec">android</tspan><tspan fill="#d7dfec">:</tspan><tspan fill="#d7dfec">label</tspan><tspan fill="#d7dfec">=</tspan><tspan fill="#a5e075">&quot;ResepKu&quot;</tspan></text>
+<text x="24" y="203" fill="#67707d" font-family="Consolas,monospace" font-size="14">6</text>
+<text x="72" y="203" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">        </tspan><tspan fill="#d7dfec">android</tspan><tspan fill="#d7dfec">:</tspan><tspan fill="#d7dfec">name</tspan><tspan fill="#d7dfec">=</tspan><tspan fill="#a5e075">&quot;${applicationName}&quot;</tspan></text>
+<text x="24" y="228" fill="#67707d" font-family="Consolas,monospace" font-size="14">7</text>
+<text x="72" y="228" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">        </tspan><tspan fill="#d7dfec">android</tspan><tspan fill="#d7dfec">:</tspan><tspan fill="#d7dfec">icon</tspan><tspan fill="#d7dfec">=</tspan><tspan fill="#a5e075">&quot;@mipmap/launcher_icon&quot;</tspan><tspan fill="#d7dfec">&gt;</tspan></text>
+<text x="24" y="253" fill="#67707d" font-family="Consolas,monospace" font-size="14">8</text>
+<text x="72" y="253" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">        &lt;</tspan><tspan fill="#d7dfec">activity</tspan></text>
+<text x="24" y="278" fill="#67707d" font-family="Consolas,monospace" font-size="14">9</text>
+<text x="72" y="278" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">            </tspan><tspan fill="#d7dfec">android</tspan><tspan fill="#d7dfec">:</tspan><tspan fill="#d7dfec">name</tspan><tspan fill="#d7dfec">=</tspan><tspan fill="#a5e075">&quot;.MainActivity&quot;</tspan></text>
+<text x="24" y="303" fill="#67707d" font-family="Consolas,monospace" font-size="14">10</text>
+<text x="72" y="303" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">            </tspan><tspan fill="#d7dfec">android</tspan><tspan fill="#d7dfec">:</tspan><tspan fill="#d7dfec">exported</tspan><tspan fill="#d7dfec">=</tspan><tspan fill="#a5e075">&quot;true&quot;</tspan></text>
+</svg>

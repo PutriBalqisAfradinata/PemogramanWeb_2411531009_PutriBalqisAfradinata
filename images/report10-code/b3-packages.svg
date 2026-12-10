@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="563" viewBox="0 0 1440 563">
+<rect width="1440" height="563" rx="14" fill="#17191f"/>
+<path d="M14 0h1412a14 14 0 0 1 14 14v32H0V14A14 14 0 0 1 14 0" fill="#282c34"/>
+<circle cx="24" cy="23" r="6.5" fill="#ff6b83"/>
+<circle cx="46" cy="23" r="6.5" fill="#ffd166"/>
+<circle cx="68" cy="23" r="6.5" fill="#71d99e"/>
+<text x="92" y="29" fill="#e8eaf0" font-family="Consolas,monospace" font-size="16" font-weight="600">pubspec.yaml  |  B3 &amp; C2/C3 PACKAGES &amp; VERSION</text>
+<text x="24" y="78" fill="#67707d" font-family="Consolas,monospace" font-size="14">19</text>
+<text x="72" y="78" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">version</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#f78c6c">1.0</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#f78c6c">0</tspan><tspan fill="#d7dfec">+</tspan><tspan fill="#f78c6c">10</tspan></text>
+<text x="24" y="103" fill="#67707d" font-family="Consolas,monospace" font-size="14">20</text>
+<text x="72" y="103" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"></text>
+<text x="24" y="128" fill="#67707d" font-family="Consolas,monospace" font-size="14">...</text>
+<text x="72" y="128" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  ...</tspan></text>
+<text x="24" y="153" fill="#67707d" font-family="Consolas,monospace" font-size="14">42</text>
+<text x="72" y="153" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#d7dfec">path</tspan><tspan fill="#d7dfec">: ^</tspan><tspan fill="#f78c6c">1.9</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#f78c6c">1</tspan></text>
+<text x="24" y="178" fill="#67707d" font-family="Consolas,monospace" font-size="14">43</text>
+<text x="72" y="178" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#d7dfec">firebase_core</tspan><tspan fill="#d7dfec">: ^</tspan><tspan fill="#f78c6c">4.2</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#f78c6c">1</tspan></text>
+<text x="24" y="203" fill="#67707d" font-family="Consolas,monospace" font-size="14">44</text>
+<text x="72" y="203" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#d7dfec">firebase_auth</tspan><tspan fill="#d7dfec">: ^</tspan><tspan fill="#f78c6c">6.1</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#f78c6c">2</tspan></text>
+<text x="24" y="228" fill="#67707d" font-family="Consolas,monospace" font-size="14">45</text>
+<text x="72" y="228" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#d7dfec">cloud_firestore</tspan><tspan fill="#d7dfec">: ^</tspan><tspan fill="#f78c6c">6.10</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#f78c6c">2</tspan></text>
+<text x="24" y="253" fill="#67707d" font-family="Consolas,monospace" font-size="14">46</text>
+<text x="72" y="253" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"></text>
+<text x="24" y="278" fill="#67707d" font-family="Consolas,monospace" font-size="14">...</text>
+<text x="72" y="278" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  ...</tspan></text>
+<text x="24" y="303" fill="#67707d" font-family="Consolas,monospace" font-size="14">58</text>
+<text x="72" y="303" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#d7dfec">shared_preferences_platform_interface</tspan><tspan fill="#d7dfec">: ^</tspan><tspan fill="#f78c6c">2.4</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#f78c6c">2</tspan></text>
+<text x="24" y="328" fill="#67707d" font-family="Consolas,monospace" font-size="14">59</text>
+<text x="72" y="328" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#d7dfec">flutter_launcher_icons</tspan><tspan fill="#d7dfec">: ^</tspan><tspan fill="#f78c6c">0.14</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#f78c6c">4</tspan></text>
+<text x="24" y="353" fill="#67707d" font-family="Consolas,monospace" font-size="14">60</text>
+<text x="72" y="353" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"></text>
+<text x="24" y="378" fill="#67707d" font-family="Consolas,monospace" font-size="14">61</text>
+<text x="72" y="378" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">flutter_launcher_icons</tspan><tspan fill="#d7dfec">:</tspan></text>
+<text x="24" y="403" fill="#67707d" font-family="Consolas,monospace" font-size="14">62</text>
+<text x="72" y="403" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#d7dfec">android</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#d7dfec">launcher_icon</tspan></text>
+<text x="24" y="428" fill="#67707d" font-family="Consolas,monospace" font-size="14">63</text>
+<text x="72" y="428" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#d7dfec">ios</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#c792ea">true</tspan></text>
+<text x="24" y="453" fill="#67707d" font-family="Consolas,monospace" font-size="14">64</text>
+<text x="72" y="453" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#d7dfec">image_path</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#d7dfec">assets</tspan><tspan fill="#d7dfec">/</tspan><tspan fill="#d7dfec">icon</tspan><tspan fill="#d7dfec">/</tspan><tspan fill="#d7dfec">icon</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">png</tspan></text>
+<text x="24" y="478" fill="#67707d" font-family="Consolas,monospace" font-size="14">65</text>
+<text x="72" y="478" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#d7dfec">adaptive_icon_background</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#a5e075">&#x27;#F4511E&#x27;</tspan></text>
+<text x="24" y="503" fill="#67707d" font-family="Consolas,monospace" font-size="14">66</text>
+<text x="72" y="503" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#d7dfec">adaptive_icon_foreground</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#d7dfec">assets</tspan><tspan fill="#d7dfec">/</tspan><tspan fill="#d7dfec">icon</tspan><tspan fill="#d7dfec">/</tspan><tspan fill="#d7dfec">icon_foreground</tspan><tspan fill="#d7dfec">.</tspan><tspan fill="#d7dfec">png</tspan></text>
+<text x="24" y="528" fill="#67707d" font-family="Consolas,monospace" font-size="14">67</text>
+<text x="72" y="528" font-family="Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#d7dfec">  </tspan><tspan fill="#d7dfec">adaptive_icon_foreground_inset</tspan><tspan fill="#d7dfec">: </tspan><tspan fill="#f78c6c">0</tspan></text>
+</svg>
